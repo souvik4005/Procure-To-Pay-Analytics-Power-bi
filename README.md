@@ -55,7 +55,7 @@ The page also includes:
 * Purchase-order concentration by supplier
 * Dynamic procurement summary
 
-![Executive Overview](images/01_Executive_Overview.png)
+![Executive Overview](01_Executive_Overview.png)
 
 ---
 
@@ -71,7 +71,7 @@ Analysis includes:
 * Receipt completion by supplier
 * Purchase-order exceptions requiring further review
 
-![Purchase Order Operations](images/02_Purchase_Order_Operations.png)
+![Purchase Order Operations](02_Purchase_Order_Operations.png)
 
 ---
 
@@ -90,7 +90,7 @@ Analysis includes:
 * Supplier-level financial summary
 * Outstanding balance by supplier
 
-![Supplier Transactions](images/03_Supplier_Transactions.png)
+![Supplier Transactions](03_Supplier_Transactions.png)
 
 ---
 
@@ -113,7 +113,7 @@ Analysis includes:
 * Procurement volume decomposition by supplier and stock item
 * Supplier–stock item purchasing profiles
 
-![Stock Item Analysis](images/04_Stock_Item_Analysis.png)
+![Stock Item Analysis](04_Stock_Item_Analysis.png)
 
 ---
 
@@ -204,7 +204,7 @@ Supplier financial transactions used for:
 
 The fact tables are intentionally kept separate rather than joined directly at transaction level.
 
-![Power BI Data Model](images/05_Data_Model.png)
+![Power BI Data Model](05_Data_Model.png)
 
 ---
 
