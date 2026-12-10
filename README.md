@@ -4,7 +4,7 @@ A **Power BI procurement analytics project** built using the Microsoft **Wide Wo
 
 The dashboard brings together purchase-order activity and supplier financial transactions to provide visibility into **procurement spend, purchasing workload, receipt performance, supplier exposure, and stock-item purchasing patterns**.
 
-![01_Executive_Overview](https://github.com/.../01_Executive_Overview.png)).
+![Executive Overview](01_Executive_Overview.png)
 
 ---
 
